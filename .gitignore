@@ -1,0 +1,37 @@
+# Maven and Java build output
+/target/
+/out/
+*.class
+
+# Logs and JVM diagnostics
+/logs/
+*.log
+*.log.*
+*.hprof
+hs_err_pid*.mdmp
+
+# Spring Boot local profile
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+!.env.*.template
+
+# IntelliJ IDEA and VS Code
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Editor and OS files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
